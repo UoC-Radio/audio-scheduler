@@ -337,7 +337,6 @@ int mldr_init_audiofile(char* filepath, const char* zone_name, const struct fade
 
 cleanup:
 	if (codec_ctx) {
-		avcodec_close(codec_ctx);
 		avcodec_free_context(&codec_ctx);
 	}
 	if (format_ctx) {
